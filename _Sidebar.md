@@ -9,5 +9,7 @@
 - [[Seleccion de componentes]]
 - [[Cableado y proteccion]]
 - [[Comunicaciones]]
+- [[Calculos de enlaces]]
 - [[Configuracion ArduPilot]]
 - [[Pruebas]]
+
